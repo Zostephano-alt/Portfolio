@@ -1,0 +1,184 @@
+/* Initialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #222;
+}
+
+/* Navigation */
+header {
+    background-color: #14213d;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav h2 span {
+    color: #00b4d8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: #00b4d8;
+}
+
+/* Accueil */
+.accueil {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    gap: 40px;
+}
+
+.texte {
+    max-width: 550px;
+}
+
+.texte h1 {
+    color: #14213d;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.texte h2 {
+    color: #0077b6;
+    font-size: 20px;
+}
+
+.texte p {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #14213d;
+}
+
+/* Photo */
+.photo img {
+    width: 270px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px #999;
+}
+
+/* Sections */
+section:not(.accueil) {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.titre {
+    color: #14213d;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+/* Cartes */
+.cartes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.carte {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 230px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.carte h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+/* Contact */
+#contact a {
+    color: #0077b6;
+}
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .accueil {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .texte h1 {
+        font-size: 27px;
+    }
+
+    .photo img {
+        width: 220px;
+        height: 270px;
+    }
+    }
+      .nb {
+        color: brown;
+        gap: 25px;
+        align-items: center;
+        margin: 100px;
+    }
